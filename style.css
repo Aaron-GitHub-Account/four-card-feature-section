@@ -1,0 +1,180 @@
+body{
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 98%);
+}
+
+/*
+---------------Mobile View (Default)-----------
+*/
+
+main{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 1em;
+    border-radius: 15px;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+    
+}
+
+hgroup{
+    max-width: 23.5em;
+    margin-bottom: 10px;
+    
+}
+
+.header-first-line{
+    font-weight: 200;
+    color: hsl(212, 6%, 44%);
+}
+
+.header-second-line{
+    font-weight: 500;
+    margin-left: 8px;
+}
+
+hgroup h1{
+    font-size: 1.7em;
+}
+
+hgroup p{
+    max-width: 19em;
+    text-align: center;
+    font-weight: 400;
+    color: hsl(212, 6%, 44%);
+
+    /*
+- Grey 500: hsl(234, 12%, 34%)
+- Grey 400: hsl(212, 6%, 44%)
+*/
+
+}
+
+p{
+    font-size: 15px;  
+}
+
+.cards{
+    max-width: 20em;
+}
+
+.card{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 360px;
+    padding: 24px 30px;
+    border-top: 4px solid black;
+    border-radius: 6px;
+    box-shadow: 0 12px 18px hsla(213, 38%, 47%, 0.2);
+    margin-top: 24px;
+}
+
+.card img{
+    display: block;
+    width: 100%;
+    width:56px;
+    height: 56px;
+    align-self: flex-end;
+    margin-top: 20px;
+}
+
+.card[data-card-type="supervisor"] {
+    border-color: hsl(180, 62%, 55%);
+  }
+
+.card[data-card-type="team-builder"] {
+    border-color: hsl(0, 78%, 62%);
+}
+
+.card[data-card-type="calculator"] {
+    border-color: hsl(212, 86%, 64%);
+}
+
+.card[data-card-type="karma"] {
+    border-color: hsl(34, 97%, 64%);
+}
+
+.card h2{
+    margin: 0;
+    color:hsl(234, 12%, 34%)
+}
+
+.card p{    
+    color:hsl(212, 6%, 44%);
+}
+
+/*
+-------------------------------------Desktop View------------------------------------------
+*/
+
+
+/* ------------ Media Queries ------------ */
+
+@media (min-width: 48em){
+
+hgroup{
+    max-width: 30em;
+        margin-bottom: -30px;
+        
+    }
+hgroup h1{
+        font-size: 2.2em;
+}
+hgroup p{
+        max-width: 30em;
+  
+    
+    }
+
+    hgroup h1{
+        text-align: center;
+    }
+
+    .header-second-line{
+        font-weight: 500;
+        margin-left: -5px;
+    }
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 66px;
+    justify-content: center;
+    align-items: center;
+    max-width: fit-content;
+}
+
+.card{
+    max-width: 280px;
+    padding: 32px;
+    padding-top: 26px;
+    margin-top: 0px;
+}
+
+.card[data-card-type="supervisor"] {
+    grid-row: 2 / span 2;
+  }
+
+.card[data-card-type="team-builder"] {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+}
+
+.card[data-card-type="calculator"] {
+    grid-column: 3;
+    grid-row: 2 / span 2;
+}
+
+.card[data-card-type="karma"] {
+    grid-column: 2;
+    grid-row: 3 / span 2;
+}
+
+}
